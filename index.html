@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patricia Firmino | Advocacia de Família em Mossoró/RN</title>
+<meta name="description" content="Dra. Patricia Firmino, advogada de Família e Saúde em Mossoró/RN. Atendimento pessoal, com escuta atenta, ética e clareza em cada etapa.">
+<meta property="og:title" content="Patricia Firmino | Advocacia">
+<meta property="og:description" content="Advocacia de Família e Saúde em Mossoró/RN. Atendimento pessoal com a Dra. Patricia Firmino, OAB/RN 20.023.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="foto-patricia.jpg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --espresso:#2E1F16;
+  --espresso-deep:#211409;
+  --espresso-soft:#3B281A;
+  --gold:#B08A3E;
+  --gold-soft:#CBA85F;
+  --gold-pale:#E7D3A1;
+  --ivory:#FAF6EF;
+  --cream:#F1E8D8;
+  --cream-2:#EADFC8;
+  --ink:#2B211A;
+  --muted:#7A6A5C;
+  --line:rgba(176,138,62,.35);
+  --wa:#25D366;
+  --serif:'EB Garamond',Georgia,serif;
+  --sans:'Montserrat',Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--ivory);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;color:var(--espresso)}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.sec-head{max-width:640px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin:12px 0 10px}
+.sec-head p{color:var(--muted)}
+section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--espresso);color:var(--ivory);font-weight:600;font-size:.92rem;padding:15px 28px;border-radius:999px;border:1px solid var(--espresso);transition:.25s;cursor:pointer}
+.btn:hover{background:var(--espresso-soft);transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;fill:currentColor}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn.gold:hover{background:#9A7734}
+.btn.ghost{background:transparent;color:var(--espresso);border-color:var(--line)}
+.btn.ghost:hover{background:var(--cream)}
+.micro{font-size:.8rem;color:var(--muted);margin-top:12px}
+
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(250,246,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 8px 30px rgba(46,31,22,.12)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.brand{display:flex;align-items:center;gap:13px}
+.mono{width:46px;height:46px;border-radius:12px;background:var(--espresso);color:var(--gold-soft);font-family:var(--serif);font-size:1.15rem;display:flex;align-items:center;justify-content:center;letter-spacing:.06em;border:1px solid var(--gold);flex:none}
+.brand-name{font-family:var(--serif);font-size:1.22rem;line-height:1.1;color:var(--espresso)}
+.brand-sub{font-size:.62rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+nav.main{display:flex;gap:30px}
+nav.main a{font-size:.85rem;font-weight:600;color:var(--espresso-soft);position:relative;padding:6px 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--gold);transition:.25s}
+nav.main a:hover::after{width:100%}
+.header-cta{padding:11px 22px;font-size:.83rem}
+.burger{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.burger span{display:block;width:24px;height:2px;background:var(--espresso);transition:.3s}
+.burger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.mobile-menu{display:none;background:var(--ivory);border-bottom:1px solid var(--line);padding:10px 24px 20px}
+.mobile-menu a{display:block;padding:12px 0;font-weight:600;color:var(--espresso);border-bottom:1px solid rgba(176,138,62,.15)}
+.mobile-menu a:last-child{border-bottom:0}
+.mobile-menu.show{display:block}
+
+/* Hero */
+.hero{padding:158px 0 84px;background:radial-gradient(900px 480px at 85% -5%,rgba(203,168,95,.20),transparent 60%),radial-gradient(700px 420px at -10% 110%,rgba(176,138,62,.12),transparent 55%),var(--ivory);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,5.2vw,4rem);margin:16px 0 18px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero .sub{font-weight:700;font-size:1.06rem;color:var(--espresso-soft);margin-bottom:10px}
+.hero .lead{color:var(--muted);max-width:520px;margin-bottom:30px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.78rem;font-weight:600;color:var(--espresso-soft)}
+.pill svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.hero-panel{position:relative}
+.arch-panel{background:var(--espresso);border-radius:230px 230px 26px 26px;padding:58px 42px 56px;text-align:center;color:var(--cream);position:relative;overflow:hidden}
+.arch-panel::before{content:"";position:absolute;inset:14px;border:1px solid rgba(203,168,95,.45);border-radius:216px 216px 18px 18px;pointer-events:none}
+.arch-panel svg.scales{width:104px;height:104px;margin:0 auto 20px;stroke:var(--gold-soft);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.arch-panel .p-title{font-family:var(--serif);font-size:1.55rem;color:var(--ivory);margin-bottom:8px}
+.arch-panel p{font-size:.9rem;color:rgba(241,232,216,.85);max-width:320px;margin:0 auto}
+.arch-words{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 18px;margin-top:24px;font-size:.7rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-pale)}
+.hero-card{position:absolute;left:-24px;bottom:-26px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 40px rgba(46,31,22,.16);padding:14px 18px;display:flex;align-items:center;gap:12px}
+.hero-card svg{width:26px;height:26px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.hero-card b{display:block;font-size:.85rem;color:var(--espresso)}
+.hero-card small{font-size:.72rem;color:var(--muted)}
+
+/* Dor */
+.dor{background:var(--cream)}
+.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dor-card{background:var(--ivory);border:1px solid var(--line);border-radius:20px;padding:30px 26px}
+.dor-card h3{font-size:1.3rem;margin-bottom:8px}
+.dor-card p{font-size:.92rem;color:var(--muted)}
+.dor-num{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.05rem;display:block;margin-bottom:12px}
+
+/* Areas */
+.areas-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+.area-card{grid-column:span 2;border:1px solid var(--line);border-radius:20px;padding:32px 28px;background:#fff;transition:.25s}
+.area-card:nth-child(4),.area-card:nth-child(5){grid-column:span 3}
+.area-card:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(46,31,22,.10);border-color:var(--gold)}
+.area-card .ic{width:54px;height:54px;border-radius:16px;background:var(--cream);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.area-card .ic svg{width:27px;height:27px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.area-card h3{font-size:1.32rem;margin-bottom:8px}
+.area-card p{font-size:.92rem;color:var(--muted)}
+
+/* Sobre */
+.sobre{background:var(--cream)}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.photo-zone{position:relative;max-width:360px;margin:0 auto;width:100%}
+.photo-panel{position:absolute;inset:26px -18px -18px 26px;background:var(--espresso);border-radius:200px 200px 22px 22px}
+.photo-arch{position:relative;border-radius:200px 200px 22px 22px;overflow:hidden;border:3px solid var(--gold-soft);box-shadow:0 24px 50px rgba(46,31,22,.22)}
+.photo-arch img{width:100%;height:auto}
+.float-card{position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(46,31,22,.16);padding:11px 16px;font-size:.78rem;font-weight:700;color:var(--espresso);display:flex;align-items:center;gap:9px;z-index:2}
+.float-card svg{width:17px;height:17px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.float-card.fc1{top:38px;left:-34px}
+.float-card.fc2{bottom:44px;right:-30px}
+.sobre h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin:12px 0 14px}
+.sobre p{color:var(--muted);margin-bottom:14px}
+.sobre p b{color:var(--espresso-soft)}
+.ficha{margin-top:26px;border-top:1px solid var(--line)}
+.ficha div{display:flex;gap:16px;padding:11px 2px;border-bottom:1px solid var(--line);font-size:.92rem}
+.ficha dt{flex:0 0 118px;font-weight:700;color:var(--espresso);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;padding-top:2px}
+.ficha dd{color:var(--espresso-soft)}
+.values{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.values span{border:1px solid var(--gold);color:var(--espresso-soft);border-radius:999px;padding:7px 15px;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.55)}
+
+/* Diferenciais */
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.dif{padding:28px 24px;border-radius:20px;background:var(--ivory);border:1px solid var(--line)}
+.dif .ic{width:48px;height:48px;border-radius:14px;background:var(--espresso);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.dif .ic svg{width:24px;height:24px;stroke:var(--gold-soft);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.dif h3{font-size:1.18rem;margin-bottom:7px}
+.dif p{font-size:.88rem;color:var(--muted)}
+
+/* Atendimento */
+.atend{background:var(--espresso);color:var(--cream)}
+.atend .sec-head h2{color:var(--ivory)}
+.atend .sec-head p{color:rgba(241,232,216,.75)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{border:1px solid rgba(203,168,95,.4);border-radius:20px;padding:30px 26px;background:rgba(255,255,255,.03)}
+.step .n{font-family:var(--serif);font-style:italic;font-size:2rem;color:var(--gold-soft);display:block;margin-bottom:12px}
+.step h3{color:var(--ivory);font-size:1.3rem;margin-bottom:8px}
+.step p{font-size:.92rem;color:rgba(241,232,216,.8)}
+.atend-note{margin-top:28px;font-size:.88rem;color:rgba(241,232,216,.75);display:flex;gap:10px;align-items:flex-start}
+.atend-note svg{width:19px;height:19px;flex:none;stroke:var(--gold-soft);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+
+/* Contato */
+.contato-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:48px;align-items:start}
+.chan{display:flex;flex-direction:column;gap:16px}
+.chan-card{display:flex;gap:16px;align-items:center;border:1px solid var(--line);background:#fff;border-radius:18px;padding:20px 22px;transition:.25s}
+.chan-card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.chan-card .ic{width:50px;height:50px;border-radius:14px;background:var(--cream);display:flex;align-items:center;justify-content:center;flex:none}
+.chan-card .ic svg{width:25px;height:25px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.chan-card .ic svg.fill{fill:var(--gold);stroke:none}
+.chan-card b{display:block;color:var(--espresso);font-size:.98rem}
+.chan-card small{color:var(--muted);font-size:.84rem}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px 30px;box-shadow:0 22px 50px rgba(46,31,22,.08)}
+.form-card h3{font-size:1.45rem;margin-bottom:6px}
+.form-card p{font-size:.9rem;color:var(--muted);margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--espresso);margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;font-family:var(--sans);font-size:.95rem;color:var(--ink);background:var(--ivory);border:1px solid var(--line);border-radius:12px;padding:13px 15px;outline:none;transition:.2s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(176,138,62,.18)}
+.field textarea{resize:vertical;min-height:96px}
+.form-card .btn{width:100%;justify-content:center}
+
+/* Footer */
+footer{background:var(--espresso-deep);color:rgba(241,232,216,.8);padding:56px 0 30px}
+.foot-grid{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap;padding-bottom:34px;border-bottom:1px solid rgba(203,168,95,.25)}
+.foot-brand .brand-name{color:var(--ivory)}
+.foot-brand p{font-size:.86rem;max-width:320px;margin-top:12px}
+.foot-col h4{font-family:var(--serif);color:var(--ivory);font-size:1.05rem;margin-bottom:14px;font-weight:500}
+.foot-col a{display:block;font-size:.88rem;padding:4px 0}
+.foot-col a:hover{color:var(--gold-soft)}
+.foot-bottom{padding-top:22px;font-size:.78rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:rgba(241,232,216,.55)}
+
+/* WhatsApp flutuante */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:70;width:58px;height:58px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(18,140,70,.4);transition:.25s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:29px;height:29px;fill:#fff}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1020px){
+  .dif-grid{grid-template-columns:repeat(2,1fr)}
+  .areas-grid{grid-template-columns:repeat(2,1fr)}
+  .area-card,.area-card:nth-child(4),.area-card:nth-child(5){grid-column:auto}
+  .area-card:nth-child(5){grid-column:span 2}
+}
+@media (max-width:860px){
+  nav.main,.header-cta{display:none}
+  .burger{display:flex}
+  .hero{padding-top:126px}
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .hero-card{left:0;bottom:-22px}
+  .hero-panel{margin-bottom:16px}
+  .arch-panel{padding-bottom:84px}
+  .sobre-grid{grid-template-columns:1fr;gap:52px}
+  .contato-grid{grid-template-columns:1fr}
+  .dor-grid,.steps{grid-template-columns:1fr}
+  .float-card.fc1{left:-6px}
+  .float-card.fc2{right:-6px}
+  section{padding:64px 0}
+}
+@media (max-width:560px){
+  .areas-grid,.dif-grid{grid-template-columns:1fr}
+  .area-card:nth-child(5){grid-column:auto}
+  .form-card{padding:26px 20px}
+  .arch-panel{padding:46px 26px 84px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio" aria-label="Patricia Firmino Advocacia">
+      <span class="mono">PF</span>
+      <span>
+        <span class="brand-name">Patricia Firmino</span><br>
+        <span class="brand-sub">Advocacia</span>
+      </span>
+    </a>
+    <nav class="main" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#areas">Áreas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn header-cta" href="https://wa.me/5584996846126?text=Ol%C3%A1%2C%20Dra.%20Patricia.%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#inicio">Início</a>
+    <a href="#areas">Áreas</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#atendimento">Atendimento</a>
+    <a href="#contato">Contato</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Advocacia de Família · Mossoró/RN</span>
+      <h1>Questões de família pedem cuidado, clareza e <em>discrição</em>.</h1>
+      <p class="sub">Atendimento jurídico pessoal em Mossoró/RN, com escuta atenta em cada etapa.</p>
+      <p class="lead">A Dra. Patricia Firmino atende pessoalmente cada caso de Direito de Família e Direito da Saúde, explicando os caminhos possíveis com ética, informação e responsabilidade.</p>
+      <a class="btn" href="https://wa.me/5584996846126?text=Ol%C3%A1%2C%20Dra.%20Patricia.%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Falar no WhatsApp
+      </a>
+      <p class="micro">Atendimento sigiloso e sem compromisso.</p>
+      <div class="pills">
+        <span class="pill"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> OAB/RN 20.023</span>
+        <span class="pill"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg> Mossoró · RN</span>
+        <span class="pill"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.4 3.6-5 7-5s6.2 1.6 7 5"/></svg> Atendimento pessoal</span>
+      </div>
+    </div>
+    <div class="hero-panel reveal">
+      <div class="arch-panel">
+        <svg class="scales" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 8v40M20 52h24M32 14L14 22m18-8l18 8"/>
+          <path d="M14 22l-5.5 11a6.8 6.8 0 0011 0L14 22zM50 22l-5.5 11a6.8 6.8 0 0011 0L50 22z"/>
+          <circle cx="32" cy="6" r="2.4"/>
+        </svg>
+        <p class="p-title">Família e Saúde</p>
+        <p>Orientação jurídica com escuta, ética e informação clara sobre os seus direitos.</p>
+        <div class="arch-words"><span>Ética</span><span>Escuta</span><span>Informação</span><span>Responsabilidade</span></div>
+      </div>
+      <div class="hero-card">
+        <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        <span><b>Resposta pessoal</b><small>Quem atende é a própria advogada</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOR / EMPATIA -->
+<section class="dor">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Como posso ajudar</span>
+      <h2>Momentos delicados pedem orientação clara</h2>
+      <p>Separação, guarda dos filhos, alimentos e partilha são decisões que mexem com a vida inteira de uma família. Entender os seus direitos é o primeiro passo para atravessar esse momento com mais tranquilidade.</p>
+    </div>
+    <div class="dor-grid">
+      <article class="dor-card reveal">
+        <span class="dor-num">primeiro</span>
+        <h3>Separação e divórcio</h3>
+        <p>Encerrar um ciclo gera dúvidas sobre bens, moradia e rotina. Com orientação desde o início, cada decisão é tomada com calma e segurança jurídica.</p>
+      </article>
+      <article class="dor-card reveal">
+        <span class="dor-num">segundo</span>
+        <h3>Guarda e convivência</h3>
+        <p>O bem estar dos filhos vem primeiro. Definir guarda e convivência de forma equilibrada protege as crianças e reduz conflitos entre os pais.</p>
+      </article>
+      <article class="dor-card reveal">
+        <span class="dor-num">terceiro</span>
+        <h3>Alimentos e partilha</h3>
+        <p>Pensão justa e divisão de bens sem desgastes desnecessários. Você entende valores, prazos e caminhos antes de qualquer passo.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ÁREAS -->
+<section id="areas">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Áreas de atuação</span>
+      <h2>Direito de Família e Direito da Saúde</h2>
+      <p>Atuação dedicada às questões que envolvem a família e o acesso à saúde, sempre com atendimento pessoal e linguagem clara.</p>
+    </div>
+    <div class="areas-grid">
+      <article class="area-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="14" r="5.2"/><circle cx="15" cy="10" r="5.2"/></svg></div>
+        <h3>Divórcio e união estável</h3>
+        <p>Divórcio consensual ou litigioso e dissolução de união estável, com atenção à partilha, à moradia e aos acordos entre as partes.</p>
+      </article>
+      <article class="area-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10A4.6 4.6 0 0112 7a4.6 4.6 0 017.5 3.5c0 5.4-7.5 10-7.5 10z"/></svg></div>
+        <h3>Guarda e convivência</h3>
+        <p>Definição e revisão de guarda, regulamentação de visitas e convivência, sempre com o melhor interesse das crianças no centro.</p>
+      </article>
+      <article class="area-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M12 7v10M15.2 9.3c-.6-1.1-1.8-1.7-3.2-1.7-1.8 0-3.2 1-3.2 2.2 0 3 6.4 1.6 6.4 4.3 0 1.2-1.4 2.2-3.2 2.2-1.4 0-2.6-.6-3.2-1.7"/></svg></div>
+        <h3>Pensão alimentícia</h3>
+        <p>Pedido, revisão e execução de alimentos para filhos e dependentes, com cálculo justo conforme a necessidade e a possibilidade de cada um.</p>
+      </article>
+      <article class="area-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 11l8-6 8 6M6 9.5V20h12V9.5M10 20v-5h4v5"/></svg></div>
+        <h3>Inventário e partilha</h3>
+        <p>Inventário judicial ou em cartório e partilha de bens, conduzidos com organização e respeito ao momento da família.</p>
+      </article>
+      <article class="area-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.9-8-11V6l8-3 8 3v4c0 6.1-8 11-8 11z"/><path d="M12 8v6M9 11h6"/></svg></div>
+        <h3>Direito da Saúde</h3>
+        <p>Negativas de planos de saúde, acesso a tratamentos, medicamentos e procedimentos, com defesa dos direitos do paciente.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="photo-zone reveal">
+      <div class="photo-panel"></div>
+      <div class="photo-arch">
+        <img src="foto-patricia.jpg" alt="Dra. Patricia Firmino, advogada em Mossoró/RN" width="350" height="350">
+      </div>
+      <div class="float-card fc1">
+        <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+        OAB/RN 20.023
+      </div>
+      <div class="float-card fc2">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        Mossoró · RN
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Sobre</span>
+      <h2>Conheça a Dra. Patricia Firmino</h2>
+      <p>Advogada em Mossoró/RN, com atuação em <b>Direito de Família</b> e <b>Direito da Saúde</b>. Atende pessoalmente cada cliente, do primeiro contato ao acompanhamento do caso.</p>
+      <p>O compromisso profissional que guia o atendimento é simples: <b>ética, escuta, informação e responsabilidade</b>. Você sabe o que está acontecendo no seu caso e quais são os próximos passos, sem juridiquês e sem promessas vazias.</p>
+      <dl class="ficha">
+        <div><dt>Nome</dt><dd>Dra. Patricia Firmino</dd></div>
+        <div><dt>Áreas</dt><dd>Direito de Família e Direito da Saúde</dd></div>
+        <div><dt>Registro</dt><dd>OAB/RN 20.023</dd></div>
+        <div><dt>WhatsApp</dt><dd>(84) 99684-6126</dd></div>
+        <div><dt>Instagram</dt><dd>@patriciafirmino.adv</dd></div>
+        <div><dt>Atendimento</dt><dd>Pessoal, com a própria advogada, em Mossoró/RN</dd></div>
+      </dl>
+      <div class="values"><span>Ética</span><span>Escuta</span><span>Informação</span><span>Responsabilidade</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Diferenciais</span>
+      <h2>Um atendimento feito para você se sentir seguro</h2>
+    </div>
+    <div class="dif-grid">
+      <article class="dif reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.4 3.6-5 7-5s6.2 1.6 7 5"/></svg></div>
+        <h3>Atendimento pessoal</h3>
+        <p>Quem recebe a sua mensagem e acompanha o seu caso é a própria Dra. Patricia, sem intermediários.</p>
+      </article>
+      <article class="dif reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10A4.6 4.6 0 0112 7a4.6 4.6 0 017.5 3.5c0 5.4-7.5 10-7.5 10z"/></svg></div>
+        <h3>Discrição em família</h3>
+        <p>Temas sensíveis tratados com o respeito e a delicadeza que a sua história merece.</p>
+      </article>
+      <article class="dif reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 118 0v3"/></svg></div>
+        <h3>Sigilo profissional</h3>
+        <p>Tudo o que você compartilha é protegido pelo sigilo da advocacia, do primeiro contato em diante.</p>
+      </article>
+      <article class="dif reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+        <h3>Clareza na orientação</h3>
+        <p>Explicações diretas sobre direitos, prazos e caminhos, para você decidir com segurança.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ATENDIMENTO -->
+<section class="atend" id="atendimento">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Atendimento</span>
+      <h2>Como funciona o primeiro contato</h2>
+      <p>Simples e sem compromisso: você conta o seu caso, entende os caminhos e decide com calma.</p>
+    </div>
+    <div class="steps">
+      <article class="step reveal">
+        <span class="n">01</span>
+        <h3>Contato pelo WhatsApp</h3>
+        <p>Envie uma mensagem pelo botão desta página e conte, com as suas palavras, o que está acontecendo.</p>
+      </article>
+      <article class="step reveal">
+        <span class="n">02</span>
+        <h3>Escuta do seu caso</h3>
+        <p>A Dra. Patricia ouve a sua situação com atenção e identifica quais direitos estão envolvidos.</p>
+      </article>
+      <article class="step reveal">
+        <span class="n">03</span>
+        <h3>Orientação e próximos passos</h3>
+        <p>Você recebe uma explicação clara sobre as possibilidades e decide, sem pressa, como quer seguir.</p>
+      </article>
+    </div>
+    <p class="atend-note reveal">
+      <svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 118 0v3"/></svg>
+      <span>Todas as conversas são sigilosas. Nenhuma informação compartilhada no atendimento é divulgada, conforme o dever de sigilo da advocacia.</span>
+    </p>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Contato</span>
+      <h2>Vamos conversar sobre o seu caso?</h2>
+      <p>Escolha o canal que preferir ou preencha o formulário. A mensagem chega pronta no WhatsApp da Dra. Patricia.</p>
+    </div>
+    <div class="contato-grid">
+      <div class="chan reveal">
+        <a class="chan-card" href="https://wa.me/5584996846126?text=Ol%C3%A1%2C%20Dra.%20Patricia.%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener">
+          <span class="ic"><svg class="fill" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></span>
+          <span><b>WhatsApp</b><small>(84) 99684-6126 · resposta pessoal da advogada</small></span>
+        </a>
+        <a class="chan-card" href="https://www.instagram.com/patriciafirmino.adv" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></span>
+          <span><b>Instagram</b><small>@patriciafirmino.adv · conteúdos sobre família e saúde</small></span>
+        </a>
+        <div class="chan-card">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <span><b>Atendimento</b><small>Mossoró/RN · com a própria advogada</small></span>
+        </div>
+      </div>
+      <form class="form-card reveal" id="contactForm" novalidate>
+        <h3>Envie a sua mensagem</h3>
+        <p>Preencha os campos e envie. A mensagem abre pronta no seu WhatsApp.</p>
+        <div class="field">
+          <label for="fNome">Nome</label>
+          <input id="fNome" name="nome" type="text" placeholder="O seu nome" required>
+        </div>
+        <div class="field">
+          <label for="fTel">Telefone</label>
+          <input id="fTel" name="telefone" type="tel" placeholder="(84) 90000-0000">
+        </div>
+        <div class="field">
+          <label for="fAssunto">Assunto</label>
+          <select id="fAssunto" name="assunto">
+            <option>Divórcio e união estável</option>
+            <option>Guarda e convivência</option>
+            <option>Pensão alimentícia</option>
+            <option>Inventário e partilha</option>
+            <option>Direito da Saúde</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fMsg">Mensagem (opcional)</label>
+          <textarea id="fMsg" name="mensagem" placeholder="Conte resumidamente o seu caso"></textarea>
+        </div>
+        <button class="btn gold" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Enviar pelo WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#inicio">
+          <span class="mono">PF</span>
+          <span>
+            <span class="brand-name">Patricia Firmino</span><br>
+            <span class="brand-sub">Advocacia</span>
+          </span>
+        </a>
+        <p>Advocacia de Família e Direito da Saúde em Mossoró/RN, com atendimento pessoal, ética e clareza.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Navegação</h4>
+        <a href="#inicio">Início</a>
+        <a href="#areas">Áreas de atuação</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#atendimento">Atendimento</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contato</h4>
+        <a href="https://wa.me/5584996846126" target="_blank" rel="noopener">WhatsApp (84) 99684-6126</a>
+        <a href="https://www.instagram.com/patriciafirmino.adv" target="_blank" rel="noopener">Instagram @patriciafirmino.adv</a>
+        <a href="#sobre">OAB/RN 20.023</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Patricia Firmino Advocacia. Todos os direitos reservados.</span>
+      <span>Mossoró · Rio Grande do Norte</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5584996846126?text=Ol%C3%A1%2C%20Dra.%20Patricia.%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+(function(){
+  var header = document.getElementById('header');
+  window.addEventListener('scroll', function(){
+    header.classList.toggle('scrolled', window.scrollY > 10);
+  }, {passive:true});
+
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('show');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menu.classList.remove('show');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:.12}) : null;
+  document.querySelectorAll('.reveal').forEach(function(el){
+    if(io){ io.observe(el); } else { el.classList.add('in'); }
+  });
+
+  document.getElementById('contactForm').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var nome = document.getElementById('fNome').value.trim();
+    var tel = document.getElementById('fTel').value.trim();
+    var assunto = document.getElementById('fAssunto').value;
+    var msg = document.getElementById('fMsg').value.trim();
+    var linhas = ['Olá, Dra. Patricia. Vim pelo site e gostaria de uma orientação.'];
+    if(nome){ linhas.push('Nome: ' + nome); }
+    if(tel){ linhas.push('Telefone: ' + tel); }
+    linhas.push('Assunto: ' + assunto);
+    if(msg){ linhas.push('Mensagem: ' + msg); }
+    var url = 'https://wa.me/5584996846126?text=' + encodeURIComponent(linhas.join('\n'));
+    window.open(url, '_blank');
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
